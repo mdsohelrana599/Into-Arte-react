@@ -5,10 +5,10 @@ import useProduct from '../Hooks/useProductCard';
 
 const Home = () => {
 
-    const { product} = useProduct()
+    const { error, loading ,product} = useProduct()
    
     const featureProduct = product.slice(0, 6)
-    console.log(product)
+   
     return (
         <div>
            <div className='flex justify-between items-center py-5'>

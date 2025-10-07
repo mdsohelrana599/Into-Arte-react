@@ -8,7 +8,7 @@ const useProduct = () => {
 
   useEffect(() => {
     setLoading(true);
-    axios("./furnitureData.json")
+    axios("../furnitureData.json")
       .then((data) => setProduct(data.data))
       .catch((err) => setError(err))
       .finally(() => setLoading(false));

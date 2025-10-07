@@ -1,10 +1,11 @@
 import React from "react";
+import { Link } from "react-router";
 
 
 
 
 const ProductCard = ({ products }) => {
- const { name, image, category}= products
+ const {id, name, image, category}= products
   return (
     <>
       <div className="card bg-base-100 hover:shadow-2xl p-4 border hover:scale-105 duration-300 transition ease-in-out">
@@ -20,7 +21,7 @@ const ProductCard = ({ products }) => {
            {category}
           </p>
           <div className="card-actions justify-end">
-            <button className="btn btn-primary">Buy Now</button>
+            <Link to={`/products/${id}`} className="btn btn-outline">View Details</Link>
           </div>
         </div>
       </div>

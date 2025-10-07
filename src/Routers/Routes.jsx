@@ -5,6 +5,7 @@ import Home from "../Pages/Home";
 import MainaLayouts from "../Layouts/MainaLayouts";
 import ErrorPage from "../Pages/ErrorPage";
 import Wishlist from "../Pages/Wishlist";
+import ProductDetails from "../Pages/ProductDetails";
 
 export const router = createBrowserRouter([
   {
@@ -14,9 +15,8 @@ export const router = createBrowserRouter([
     hydrateFallbackElement: <h1>Loading....</h1>,
     children: [
       {
-        index:true,
+        index: true,
         Component: Home,
-        loader: () => fetch('./furnitureData.json')
       },
       {
         path: "/products",
@@ -26,9 +26,13 @@ export const router = createBrowserRouter([
         path: "/wishlist",
         Component: Wishlist,
       },
+      {
+        path: "/products/:id",
+        Component: ProductDetails,
+      },
     ],
   },
- 
+
   //   {
   //     path: "/",
   //     Component: App,
